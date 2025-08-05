@@ -1,0 +1,26 @@
+# VoiceScribe - Multilingual Voice-to-Text Book Writing Application
+# Required packages for the application
+# GUI Framework
+tkinter-tooltip==2.2.0
+customtkinter==5.2.2
+
+
+# Speech Recognition and Text-to-Speech
+SpeechRecognition==3.10.0
+pyaudio==0.2.11
+pyttsx3==2.90
+googletrans==4.0.0rc1
+
+# Language Processing and Script Conversion
+transliterate==1.10.2
+indic-transliteration==2.3.39
+polyglot==16.7.4
+langdetect==1.0.9
+
+# Document Generation
+python-docx==0.8.11
+fpdf2==2.7.6
+reportlab==4.0.5
+
+# Audio processing
+wave==0.0.2
